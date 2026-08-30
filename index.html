@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicare - Doctor Appointment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+    <!-- =================================
+         NAVBAR
+    ================================= -->
+
+    <header class="navbar">
+
+        <!-- Logo -->
+
+        <div class="logo">
+            Medi<span>Care</span>
+        </div>
+
+
+        <!-- Navigation -->
+
+        <nav class="nav-links">
+
+            <a href="#home">Home</a>
+
+            <a href="#doctors">Doctors</a>
+
+            <a href="#services">Services</a>
+
+            <a href="#about">About</a>
+
+        </nav>
+
+
+        <!-- Login button -->
+
+        <button class="login-btn">
+            Login
+        </button>
+
+    </header>
+
+
+
+    <!-- =================================
+         HERO SECTION
+    ================================= -->
+
+    <section class="hero" id="home">
+
+
+        <div class="hero-content">
+
+
+            <p class="small-heading">
+                YOUR HEALTH, OUR PRIORITY
+            </p>
+
+
+            <h1>
+
+                Find the Right
+                <span>Doctor</span>
+                for You
+
+            </h1>
+
+
+            <p class="hero-text">
+
+                Discover trusted doctors near you and
+                book your appointment easily and quickly.
+
+            </p>
+
+
+            <!-- Search box -->
+
+            <div class="search-box">
+
+
+                <!-- Search input -->
+
+                <input
+                    type="text"
+                    placeholder="Search doctor or specialist..."
+                >
+
+
+                <!-- Category -->
+
+                <select>
+
+                    <option>
+                        All Specialties
+                    </option>
+
+                    <option>
+                        Cardiologist
+                    </option>
+
+                    <option>
+                        Dentist
+                    </option>
+
+                    <option>
+                        Dermatologist
+                    </option>
+
+                    <option>
+                        Pediatrician
+                    </option>
+
+                    <option>
+                        Gynecologist
+                    </option>
+
+                </select>
+
+
+                <!-- Search button -->
+
+                <button>
+                    Search
+                </button>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =================================
+         DOCTORS SECTION
+    ================================= -->
+
+    <section class="doctors-section" id="doctors">
+
+
+        <!-- Section heading -->
+
+        <div class="section-heading">
+
+            <p>
+                OUR SPECIALISTS
+            </p>
+
+            <h2>
+                Meet Our Doctors
+            </h2>
+
+            <span>
+                Choose from our experienced and trusted
+                healthcare professionals.
+            </span>
+
+        </div>
+
+
+
+        <!-- Doctor cards container -->
+
+        <div class="doctor-container">
+
+
+
+            <!-- =================================
+                 DOCTOR 1
+            ================================= -->
+
+            <div class="doctor-card">
+
+
+                <!-- Doctor image -->
+
+                <div class="doctor-image">
+
+                    <img  id="doctorImage" 
+                        src="images/dr1.avif"
+                        alt="Dr Sarah Ahmed"
+                    >
+
+                    <!-- Available badge -->
+
+                    <span class="available">
+                        Available
+                    </span>
+
+                </div>
+
+
+                <!-- Doctor information -->
+
+                <div class="doctor-info">
+
+
+                    <span id="doctorRating">
+                           ⭐ 4.9
+                          </span>
+
+                    <h3>
+                        Dr. Sarah Ahmed
+                    </h3>
+
+
+                    <p>
+                        Cardiologist
+                    </p>
+
+
+                    <p  class="doctor-location">
+                        📍 Karachi, Pakistan
+                    </p>
+
+
+                    <p>
+                        💼 8 Years Experience
+                    </p>
+
+
+                    <!-- Bottom information -->
+
+                    <div class="card-footer">
+
+
+                        <div>
+
+                            <small>
+                                Consultation
+                            </small>
+
+                            <strong>
+                                Rs. 1500
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <small>
+                                Available
+                            </small>
+
+                            <strong>
+                                10 AM - 2 PM
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- Buttons -->
+
+                    <div class="card-buttons">
+
+                        <button class="details-btn">
+                            View Details
+                        </button>
+                        <a href="booking.html?doctor=sarah" class="book-link">
+                     <button class="book-btn">
+                      Book Appointment
+                           </button>
+                               </a>
+                        
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 DOCTOR 2
+            ================================= -->
+
+            <div class="doctor-card">
+
+                <div class="doctor-image">
+
+                    <img  id="doctorImage"
+                        src="images/dr5.png"
+                        alt="Dr Ali Khan"
+                    >
+
+                    <span class="available">
+                        Available
+                    </span>
+
+                </div>
+
+
+                <div class="doctor-info">
+
+                    <span id="doctorRating">
+                               ⭐ 4.8
+                               </span>
+
+                    <h3>
+                        Dr. Ali Khan
+                    </h3>
+
+                    <p>
+                        Dentist
+                    </p>
+
+                    <p  class="doctor-location">
+                        📍 Karachi, Pakistan
+                    </p>
+
+                    <p>
+                        💼 6 Years Experience
+                    </p>
+
+
+                    <div class="card-footer">
+
+                        <div>
+
+                            <small>
+                                Consultation
+                            </small>
+
+                            <strong  id="doctorFee">
+                                Rs. 1200
+                            </strong>
+
+                        </div>
+
+                        <div>
+
+                            <small>
+                                Available
+                            </small>
+
+                            <strong>
+                                11 AM - 3 PM
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                  
+                    <div class="card-buttons">
+
+                        <button class="details-btn">
+                            View Details
+                        </button>
+                    <a href="booking.html?doctor=Ali" class="book-link">
+                    <button class="book-btn">
+                     Book Appointment
+                         </button>
+                             </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 DOCTOR 3
+            ================================= -->
+
+            <div class="doctor-card">
+
+                <div class="doctor-image">
+
+                    <img
+                        src="images/dr.jpg"
+                        alt="Dr Ayesha Malik"
+                    >
+
+                    <span class="available">
+                        Available
+                    </span>
+
+                </div>
+
+
+                <div class="doctor-info">
+
+                    <span>
+                             ⭐ 4.9
+                                </span>
+
+                    <h3>
+                        Dr. Ayesha Malik
+                    </h3>
+
+                    <p>
+                        Dermatologist
+                    </p>
+
+                    <p  class="doctor-location">
+                        📍 Lahore, Pakistan
+                    </p>
+
+                    <p>
+                        💼 7 Years Experience
+                    </p>
+
+
+                    <div class="card-footer">
+
+                        <div>
+
+                            <small>
+                                Consultation
+                            </small>
+
+                            <strong  id="doctorFee">
+                                Rs. 1800
+                            </strong>
+
+                        </div>
+
+                        <div>
+
+                            <small>
+                                Available
+                            </small>
+                            <strong>
+                                9 AM - 1 PM
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="card-buttons">
+
+                        <button class="details-btn">
+                            View Details
+                        </button>
+               <a href="booking.html?doctor=Ayesha" class="book-link">
+                 <button class="book-btn">
+                    Book Appointment
+                          </button>
+                         </a>
+                        
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 DOCTOR 4
+            ================================= -->
+
+            <div class="doctor-card">
+
+                <div class="doctor-image">
+
+                    <img 
+                        src="images/dr3.jpg"
+                        alt="Dr Hamza Ahmed"
+                    >
+
+                    <span class="available">
+                        Available
+                    </span>
+
+                </div>
+
+
+                <div class="doctor-info">
+
+                    <span>
+                          ⭐ 5.9
+                         </span>
+
+                    <h3>
+                        Dr. Hamza Ahmed
+                    </h3>
+
+                    <p>
+                        Pediatrician
+                    </p>
+
+                    <p  class= "doctor-location">
+                    
+                        📍 Islamabad, Pakistan
+                    </p>
+
+                    <p>
+                        💼 5 Years Experience
+                    </p>
+
+
+                    <div class="card-footer">
+
+                        <div>
+
+                            <small>
+                                Consultation
+                            </small>
+
+                            <strong>
+                                Rs. 1300
+                            </strong>
+
+                        </div>
+
+                        <div>
+
+                            <small>
+                                Available
+                            </small>
+
+                            <strong>
+                                10 AM - 4 PM
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="card-buttons">
+
+                        <button class="details-btn">
+                            View Details
+                        </button>
+
+                         <a href="booking.html?doctor=Hamza" class="book-link">
+                        <button class="book-btn">
+                                 Book Appointment
+                                    </button>
+                                    </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 DOCTOR 5
+            ================================= -->
+
+            <div class="doctor-card">
+
+                <div  class="doctor-image">
+
+                    <img 
+                        src="images/dr2.png"
+                        alt="Dr Hina Shah"
+                    >
+
+                    <span class="available">
+                        Available
+                    </span>
+
+                </div>
+
+
+                <div class="doctor-info">
+                        
+              <span id="doctorRating">
+                 ⭐ 4.9
+                    </span>
+
+
+                    <h3>
+                        Dr. Hina Shah
+                    </h3>
+
+                    <p>
+                        Gynecologist
+                    </p>
+
+                    <p  class="doctor-location" >
+                        📍 Karachi, Pakistan
+                    </p>
+
+                    <p>
+                        💼 9 Years Experience
+                    </p>
+
+
+                    <div class="card-footer">
+
+                        <div>
+
+                            <small>
+                                Consultation
+                            </small>
+
+                            <strong>
+                                Rs. 2000
+                            </strong>
+
+                        </div>
+
+                        <div>
+
+                            <small>
+                                Available
+                            </small>
+
+                            <strong>
+                                12 PM - 4 PM
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="card-buttons">
+
+                        <button class="details-btn">
+                            View Details
+                        </button>
+                       
+                       
+                       <a href="booking.html?doctor=Hina" class="book-link">
+                         <button class="book-btn">
+                                Book Appointment
+                                   </button>
+                                </a>
+                         
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 DOCTOR 6
+            ================================= -->
+
+            <div class="doctor-card">
+
+                <div class="doctor-image">
+
+                    <img
+                        src="images/dr4.webp"
+                        alt="Dr Usman Raza"
+                    >
+
+                    <span class="available">
+                        Available
+                    </span>
+
+                </div>
+
+
+                <div class="doctor-info">
+                     <span >
+                        ⭐ 4.6
+                         </span>
+                    
+
+                    <h3>
+                        Dr. Usman Raza
+                    </h3>
+
+                    <p >
+                        General Physician
+                    </p>
+
+                    <p  class="doctor-location">
+                        📍 Lahore, Pakistan
+                    </p>
+
+                    <p>
+                        💼 10 Years Experience
+                    </p>
+
+
+                    <div class="card-footer">
+
+                        <div>
+
+                            <small>
+                                Consultation
+                            </small>
+
+                            <strong  >
+                                Rs. 1000
+                            </strong>
+
+                        </div>
+
+                        <div>
+
+                            <small>
+                                Available
+                            </small>
+
+                            <strong>
+                                9 AM - 3 PM
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="card-buttons">
+
+                        <button class="details-btn">
+                            View Details
+                        </button>
+                          <a href="booking.html?doctor=Usman" class="book-link">
+                   <button class="book-btn">
+                        Book Appointment
+                             </button>
+                            </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================
+         SERVICES
+    ================================= -->
+
+    <section class="services" id="services">
+
+
+        <div class="section-heading">
+
+            <p>
+                OUR SERVICES
+            </p>
+
+            <h2>
+                Healthcare Made Easy
+            </h2>
+
+        </div>
+
+
+        <div class="service-container">
+
+
+            <div class="service-box">
+
+                <div class="service-icon">
+                    🩺
+                </div>
+
+                <h3>
+                    Find Doctors
+                </h3>
+
+                <p>
+                    Find experienced doctors
+                    according to your needs.
+                </p>
+
+            </div>
+
+
+            <div class="service-box">
+
+                <div class="service-icon">
+                    📅
+                </div>
+
+                <h3>
+                    Easy Booking
+                </h3>
+
+                <p>
+                    Book your appointment
+                    quickly and easily.
+                </p>
+
+            </div>
+
+
+            <div class="service-box">
+
+                <div class="service-icon">
+                    ⭐
+                </div>
+
+                <h3>
+                    Patient Reviews
+                </h3>
+
+                <p>
+                    Read ratings and reviews
+                    from other patients.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================
+         FOOTER
+    ================================= -->
+
+    <footer id="about">
+
+        <div class="footer-logo">
+            Medi<span>Care</span>
+        </div>
+
+        <p>
+            Find trusted doctors and book
+            your appointment with ease.
+        </p>
+
+        <p class="copyright">
+            © 2026 MediCare. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+</body>
+</html>
